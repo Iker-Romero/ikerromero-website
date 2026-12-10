@@ -51,11 +51,15 @@ export const generateMetadata = async ({ params: { locale } }: Props) => {
       description,
       images: [
         {
-          url: '/images/iker/ratio2-closeupShot.webp',
-          width: 878,
-          height: 439
+          url: '/images/iker/ratio2-closeupShot-v2.webp',
+          width: 1200,
+          height: 600
         },
-        { url: '/images/iker/ratio1-closeupShot.webp', width: 462, height: 462 }
+        {
+          url: '/images/iker/ratio1-closeupShot-v2.webp',
+          width: 800,
+          height: 800
+        }
       ]
     }
   }
