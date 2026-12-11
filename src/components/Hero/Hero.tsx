@@ -32,11 +32,11 @@ const Hero = () => {
             'object-contain w-full h-full animate-hidden scaleInFromLeftBottom',
             'rounded-3xl' // To match CTAs
           )}
-          width={991}
-          height={1321}
+          width={1311}
+          height={1748}
           sizes="(max-width: 768px) calc(100vw - 2rem), 400px"
-          src="/images/iker/ratio0.75-mediumShot.webp"
-          alt="Iker Romero, fullstack web developer, by the ocean in Galicia, Spain"
+          src="/images/iker/ratio0.75-mediumShot-v2.webp"
+          alt="Iker Romero, fullstack web developer, outdoors in Galicia, Spain"
         />
       </div>
     </section>
