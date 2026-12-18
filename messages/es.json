@@ -3,7 +3,7 @@
     "metaDescription": "Desarrollador web fullstack en España. Diseño, construyo y opero aplicaciones web en producción de extremo a extremo. Fundador de HabitsFlow (más de 1000 usuarios)."
   },
   "hero": {
-    "description": "Desarrollador web fullstack basado en España. Diseño, construyo y opero aplicaciones web en producción de extremo a extremo — frontend, backend, despliegue, monitorización."
+    "description": "Desarrollador web fullstack basado en España. Diseño, construyo y opero aplicaciones web en producción de extremo a extremo — frontend, backend, despliegue, monitorización. Desarrollo con IA: Claude Code a diario desde 2025, tras años programando sin agentes. Cuestiono el plan primero y exijo tests que prueben el resultado."
   },
   "contact": {
     "CTA": "Comencemos",
@@ -52,7 +52,7 @@
       {
         "id": "habitsflow",
         "name": "HabitsFlow",
-        "description": "App de seguimiento de hábitos con más de 1000 usuarios registrados. App web en producción, app móvil próximamente en Google Play.",
+        "description": "App de seguimiento de hábitos con más de 1000 usuarios registrados. App web en producción.",
         "badge": "1000+ usuarios"
       },
       {
