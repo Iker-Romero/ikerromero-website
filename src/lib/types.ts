@@ -8,10 +8,11 @@ export type TechnologiesType = (
   | 'TypeScript'
   | 'React'
   | 'React Native'
-  | 'NextJS'
+  | 'Next.js'
   | 'NodeJS'
   | 'Express'
   | 'MongoDB'
+  | 'Stripe'
   | 'SQLite'
   | 'Expo'
 )[]

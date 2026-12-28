@@ -1,19 +1,21 @@
 import Link from '@/components/Link/Link'
-import { useTranslations } from 'next-intl'
+import { LOCALE_NAMES, locales } from 'consts'
+import { getLocale } from 'next-intl/server'
 
-const Navbar = () => {
-  const t = useTranslations('contact')
+const Navbar = async () => {
+  const locale = await getLocale()
+  const otherLocales = locales.filter(l => l !== locale)
 
   return (
-    <nav className="w-full max-w-225 mx-auto flex gap-8 justify-between items-center min-h-16 p-2">
+    <nav className="w-full max-w-225 mx-auto flex justify-between items-center h-14 md:h-20 px-4">
       <Link id="navbarLogo" href="/" variant="logo">
         {'< Iker />'}
       </Link>
-      <div>
-        <Link id="navbarCTA" href="/contact" variant="callToActionSecondary">
-          {t('CTA')}
+      {otherLocales.map(l => (
+        <Link key={l} href="/" locale={l} lang={l} variant="action">
+          {LOCALE_NAMES[l]}
         </Link>
-      </div>
+      ))}
     </nav>
   )
 }

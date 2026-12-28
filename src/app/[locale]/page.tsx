@@ -1,4 +1,3 @@
-import Contact from '@/components/Contact/Contact'
 import Experience from '@/components/Experience/Experience'
 import Hero from '@/components/Hero/Hero'
 import Projects from '@/components/Projects/Projects'
@@ -10,7 +9,7 @@ type Props = {
   params: { locale: Locale }
 }
 
-const Home = async ({ params: { locale } }: Props) => {
+const Home = ({ params: { locale } }: Props) => {
   unstable_setRequestLocale(locale)
 
   return (
@@ -18,7 +17,6 @@ const Home = async ({ params: { locale } }: Props) => {
       <Hero />
       <Projects />
       <Experience />
-      <Contact />
     </div>
   )
 }

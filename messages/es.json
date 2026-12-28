@@ -1,9 +1,30 @@
 {
   "home": {
-    "metaDescription": "Desarrollador web fullstack en España. Diseño, construyo y opero aplicaciones web en producción de extremo a extremo. Fundador de HabitsFlow (más de 1000 usuarios)."
+    "metaDescription": "Desarrollador web fullstack. Busco trabajo en un equipo de producto. Diseñé, programé y lancé yo solo HabitsFlow (más de 1.000 usuarios), con React, Next.js, TypeScript y Node.js."
   },
   "hero": {
-    "description": "Desarrollador web fullstack basado en España. Diseño, construyo y opero aplicaciones web en producción de extremo a extremo — frontend, backend, despliegue, monitorización. Desarrollo con IA: Claude Code a diario desde 2025, tras años programando sin agentes. Cuestiono el plan primero y exijo tests que prueben el resultado."
+    "role": "Desarrollador web fullstack",
+    "description": "Construyo aplicaciones web de principio a fin: frontend, backend, pagos y despliegue. Llevo más de tres años trabajando con React, Next.js, TypeScript y Node.js.",
+    "facts": [
+      {
+        "label": "Busco",
+        "value": "Trabajo en un equipo de producto"
+      },
+      {
+        "label": "Dónde",
+        "value": "En remoto, o presencial en toda la UE o Suiza"
+      },
+      {
+        "label": "Visado",
+        "value": "No lo necesito, soy ciudadano de la UE"
+      },
+      {
+        "label": "Empiezo",
+        "value": "De inmediato"
+      }
+    ],
+    "email": "Escríbeme",
+    "cv": "CV"
   },
   "contact": {
     "CTA": "Comencemos",
@@ -44,86 +65,59 @@
     }
   },
   "experience": {
-    "title": "Experiencia laboral",
+    "title": "Experiencia",
     "jobs": [
       {
-        "id": 1,
-        "datesRange": "Enero 2023 - Marzo 2024",
-        "role": "Desarrollador Web Front-end",
-        "company": "Triskell Software",
-        "description": "He colaborado con un talentoso equipo en el desarrollo de una nueva interfaz web moderna y eficiente. Mejorando así la experiencia de usuario y optimizando el rendimiento del software de gestión de cartera de proyectos de Triskell."
+        "dates": "Desde enero de 2024",
+        "role": "Fundador y desarrollador",
+        "company": "HabitsFlow",
+        "description": "Mi propio producto, desde el primer diseño hasta los pagos y la versión en inglés."
+      },
+      {
+        "dates": "Junio a agosto de 2023",
+        "role": "Desarrollador web fullstack freelance",
+        "company": "Madrid Delta",
+        "description": "Un sistema interno de reservas y rankings para una academia de las Fuerzas de Seguridad del Estado, con datos sensibles de usuarios. Me llamaron para terminarlo, en un equipo de dos. Escribí a mano cerca de la mitad del código, front y back."
+      },
+      {
+        "dates": "Enero de 2023 a marzo de 2024",
+        "role": "Desarrollador web front-end",
+        "company": "Triskell Software, en remoto",
+        "description": "Colaboré en la nueva interfaz web de su software de gestión de cartera de proyectos."
+      },
+      {
+        "dates": "2022",
+        "role": "Bootcamp de Desarrollo Web Full Stack",
+        "company": "NEOLAND, Madrid",
+        "description": "Top de la promoción."
       }
-    ]
+    ],
+    "languages": {
+      "label": "Idiomas",
+      "value": "Español (nativo), inglés (a diario) y gallego"
+    }
   },
   "projects": {
     "title": "Proyectos",
-    "items": [
-      {
-        "id": "habitsflow",
+    "items": {
+      "habitsflow": {
         "name": "HabitsFlow",
-        "description": "App de seguimiento de hábitos con más de 1000 usuarios registrados. App web en producción.",
-        "badge": "1000+ usuarios"
+        "badge": "Más de 1.000 usuarios",
+        "description": "Una app de hábitos que diseñé, programé y lancé yo solo: frontend, backend y suscripciones con Stripe. La hice antes de usar agentes de IA.",
+        "linkText": "Abrir habitsflow.com"
       },
-      {
-        "id": "liftlog",
+      "liftlog": {
         "name": "Lift Log",
-        "description": "La app de gimnasio con la que registro mis entrenos: 118 desde octubre de 2025. Funciona sin conexión. Hecha con agentes de IA y comprobada con más de 500 tests automáticos.",
-        "badge": "Demo"
-      },
-      {
-        "id": "madriddelta",
-        "name": "Madrid Delta",
-        "description": "Sistema interno de reservas y rankings para academia de formación de las Fuerzas de Seguridad del Estado. Trabajo por contrato, equipo de 2.",
-        "badge": "Contrato"
+        "badge": "118 entrenos registrados",
+        "description": "La app de gimnasio con la que entreno desde octubre de 2025. Funciona sin conexión. El código lo escribieron agentes de IA: yo decido qué hacer, cuestiono su plan y pido tests. Ya hay más de 500.",
+        "linkText": "Abrir la demo"
       }
-    ]
+    }
   },
   "footer": {
-    "aboutMe": { "title": "Sobre mí" },
-    "legal": {
-      "title": "Legal",
-      "links": [
-        { "id": 1, "name": "Aviso legal" },
-        { "id": 2, "name": "Política de privacidad" }
-      ]
-    },
+    "title": "Contacto",
+    "text": "La mejor forma de contactar conmigo es por correo.",
     "copyright": "© 2023-presente Iker Romero. Todos los derechos reservados."
-  },
-  "terms": {
-    "title": "Aviso Legal",
-    "metaDescription": "Explora los términos legales que rigen el uso de los servicios de diseño web de Iker Romero, incluyendo la propiedad del sitio web, términos de uso y derechos de propiedad intelectual.",
-    "ownership": {
-      "title": "Propiedad del Sitio Web",
-      "bulletPoints": {
-        "owner": { "key": "Propietario" },
-        "nationalID": { "key": "ID Nacional" },
-        "address": { "key": "Dirección", "value": "España" }
-      }
-    },
-    "purposeOfTheWebsite": {
-      "title": "Propósito del Sitio Web",
-      "description": "El propósito de este sitio web es presentar a los posibles clientes el calibre de proyectos que creo. También ofrece una vía para aquellos interesados en mis servicios para conectarse conmigo."
-    },
-    "termsOfUser": {
-      "title": "Términos de Uso",
-      "description": "Al usar este sitio web, aceptas sus términos de uso. Los usuarios se comprometen a utilizar el sitio web y su contenido de acuerdo con la ley, este Aviso Legal y el orden público. Está estrictamente prohibido cualquier uso ilegal o perjudicial del sitio web, en contra del propietario o terceros."
-    },
-    "intellectualProperty": {
-      "title": "Propiedad Intelectual e Industrial",
-      "paragraphs": [
-        "El sitio web, que incluye su programación, edición, compilación y otros elementos necesarios para su funcionamiento, junto con diseños, logos, texto, fotografías y gráficos, son propiedad de Iker Romero Carames. En los casos en que el contenido no sea de propiedad original, se han obtenido las licencias o autorizaciones necesarias de los respectivos autores. Todo el contenido del sitio web está debidamente protegido por las leyes de propiedad intelectual e industrial.",
-        "Está expresamente prohibido el uso, reproducción, distribución, modificación, alteración o descompilación de cualquier contenido, ya sea en su totalidad o en parte, sin el previo consentimiento por escrito de Iker Romero Carames. Cualquier uso no autorizado del contenido de este sitio web será considerado como una infracción grave de los derechos de propiedad intelectual e industrial.",
-        "Las imágenes y otros elementos visuales presentes en este sitio web son propiedad de Iker Romero Carames o se utilizan bajo licencias o permisos adecuados. Respetando los términos de licencia originales de cualquier contenido de terceros, está estrictamente prohibido el uso o reproducción de contenido específicamente propiedad de Iker Romero Carames."
-      ]
-    },
-    "limitationOfLiability": {
-      "title": "Limitación de Responsabilidad",
-      "description": "El propietario no es responsable de los daños derivados de interferencias, omisiones, interrupciones, virus informáticos, averías o desconexiones debido a factores ajenos al control del propietario."
-    },
-    "lawAndJurisdiction": {
-      "title": "Ley Aplicable y Jurisdicción",
-      "description": "La ley española rige cualquier disputa o problema relacionado con este sitio web o las actividades en él. Ambas partes acuerdan la jurisdicción de los Tribunales de España para su resolución."
-    }
   },
   "privacyPolicy": {
     "title": "Política de Privacidad",

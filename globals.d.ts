@@ -9,7 +9,11 @@ type Home = {
 
 // Hero
 type Hero = {
+  role: string
   description: string
+  facts: { label: string; value: string }[]
+  email: string
+  cv: string
 }
 
 // Contact
@@ -67,8 +71,7 @@ type Benefits = {
 // Experience
 
 type Job = {
-  id: number
-  datesRange: string
+  dates: string
   role: string
   company: string
   description: string
@@ -77,56 +80,27 @@ type Job = {
 type Experience = {
   title: string
   jobs: Job[]
+  languages: { label: string; value: string }
 }
 
 // Projects
 type Project = {
-  id: string
   name: string
+  badge: string
   description: string
-  badge?: string
+  linkText: string
 }
 
 type Projects = {
   title: string
-  items: Project[]
+  items: { [key in 'habitsflow' | 'liftlog']: Project }
 }
 
 // Footer
 type Footer = {
-  aboutMe: { title: string }
-  legal: {
-    title: string
-    links: {
-      id: number
-      name: string
-    }[]
-  }
+  title: string
+  text: string
   copyright: string
-}
-
-// Terms
-type IntellectualPropertyDetails = {
-  title: string
-  paragraphs: string[]
-}
-
-type Terms = {
-  title: string
-  metaDescription: string
-  ownership: SectionDetails & {
-    bulletPoints: {
-      [key in 'owner' | 'nationalID' | 'address']: {
-        key: string
-        value: string
-      }
-    }
-  }
-  purposeOfTheWebsite: SectionDetails
-  termsOfUser: SectionDetails
-  intellectualProperty: IntellectualPropertyDetails
-  limitationOfLiability: SectionDetails
-  lawAndJurisdiction: SectionDetails
 }
 
 // PrivacyPolicy
@@ -167,7 +141,6 @@ type Messages = {
   experience: Experience
   projects: Projects
   footer: Footer
-  terms: Terms
   privacyPolicy: PrivacyPolicy
 }
 

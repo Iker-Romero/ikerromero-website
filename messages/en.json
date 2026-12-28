@@ -1,9 +1,30 @@
 {
   "home": {
-    "metaDescription": "Fullstack web developer based in Spain. Designs, builds, and ships production web applications end-to-end. Founder of HabitsFlow (1,000+ users)."
+    "metaDescription": "Fullstack web developer, looking for a job in a product team. I designed, built and launched HabitsFlow (1,000+ users) on my own, with React, Next.js, TypeScript and Node.js."
   },
   "hero": {
-    "description": "Fullstack web developer based in Spain. I design, build, and ship production web applications end-to-end — frontend, backend, deployment, monitoring. AI-assisted development: Claude Code daily since 2025, after years of coding without agents. I challenge the plan first and require tests that prove the result."
+    "role": "Fullstack web developer",
+    "description": "I build web applications from start to finish: frontend, backend, payments and deployment. I’ve worked with React, Next.js, TypeScript and Node.js for more than three years.",
+    "facts": [
+      {
+        "label": "Looking for",
+        "value": "A job in a product team"
+      },
+      {
+        "label": "Where",
+        "value": "Remote, or on site anywhere in the EU or Switzerland"
+      },
+      {
+        "label": "Visa",
+        "value": "Not needed, I’m an EU citizen"
+      },
+      {
+        "label": "Start",
+        "value": "Right away"
+      }
+    ],
+    "email": "Email me",
+    "cv": "CV"
   },
   "contact": {
     "CTA": "Let's Start",
@@ -44,86 +65,59 @@
     }
   },
   "experience": {
-    "title": "Work Experience",
+    "title": "Experience",
     "jobs": [
       {
-        "id": 1,
-        "datesRange": "January 2023 - March 2024",
-        "role": "Front-end Web Developer",
-        "company": "Triskell Software",
-        "description": "I have collaborated with a talented team on the development of a new, modern, and efficient web interface. This improves the user experience and optimizes the performance of Triskell's project portfolio management software."
+        "dates": "Since January 2024",
+        "role": "Founder and developer",
+        "company": "HabitsFlow",
+        "description": "My own product, from the first design to the payments and the English version."
+      },
+      {
+        "dates": "June to August 2023",
+        "role": "Freelance fullstack web developer",
+        "company": "Madrid Delta",
+        "description": "An internal bookings and rankings system for a Spanish police academy, with sensitive user data. They brought me in to finish it, in a team of two. I wrote about half of the code by hand, front and back."
+      },
+      {
+        "dates": "January 2023 to March 2024",
+        "role": "Front-end web developer",
+        "company": "Triskell Software, remote",
+        "description": "I worked on the new web interface of its project portfolio management software."
+      },
+      {
+        "dates": "2022",
+        "role": "Full Stack Web Development bootcamp",
+        "company": "NEOLAND, Madrid",
+        "description": "Top of the class."
       }
-    ]
+    ],
+    "languages": {
+      "label": "Languages",
+      "value": "English (every day), Spanish (native) and Galician"
+    }
   },
   "projects": {
     "title": "Projects",
-    "items": [
-      {
-        "id": "habitsflow",
+    "items": {
+      "habitsflow": {
         "name": "HabitsFlow",
-        "description": "Habit tracking app with 1000+ user signups. Web app in production.",
-        "badge": "1000+ users"
+        "badge": "1,000+ users",
+        "description": "A habit tracker that I designed, built and launched on my own: frontend, backend and Stripe subscriptions. I built it before I used coding agents.",
+        "linkText": "Open habitsflow.com"
       },
-      {
-        "id": "liftlog",
+      "liftlog": {
         "name": "Lift Log",
-        "description": "The gym tracker I train with: 118 workouts logged since October 2025. Works offline. Built with AI coding agents and checked by 500+ automated tests.",
-        "badge": "Live demo"
-      },
-      {
-        "id": "madriddelta",
-        "name": "Madrid Delta",
-        "description": "Internal booking and ranking system for Spanish security forces training academy. Contract work, team of 2.",
-        "badge": "Contract"
+        "badge": "118 workouts logged",
+        "description": "The gym tracker I train with, since October 2025. It works offline. Coding agents wrote the code: I decide what to build, question their plan and ask for tests. There are more than 500.",
+        "linkText": "Open the demo"
       }
-    ]
+    }
   },
   "footer": {
-    "aboutMe": { "title": "About me" },
-    "legal": {
-      "title": "Legal",
-      "links": [
-        { "id": 1, "name": "Legal notice" },
-        { "id": 2, "name": "Privacy policy" }
-      ]
-    },
+    "title": "Contact",
+    "text": "Email is the best way to reach me.",
     "copyright": "© 2023-present Iker Romero. All rights reserved."
-  },
-  "terms": {
-    "title": "Legal Notice",
-    "metaDescription": "Explore the legal terms governing the use of Iker Romero's web design services, including website ownership, terms of use, and intellectual property rights.",
-    "ownership": {
-      "title": "Website Ownership",
-      "bulletPoints": {
-        "owner": { "key": "Owner" },
-        "nationalID": { "key": "National ID" },
-        "address": { "key": "Address", "value": "Spain" }
-      }
-    },
-    "purposeOfTheWebsite": {
-      "title": "Purpose of the Website",
-      "description": "The purpose of this website is to showcase to potential clients the caliber of projects I create. It also provides a way for those interested in my services to connect with me."
-    },
-    "termsOfUser": {
-      "title": "Terms of Use",
-      "description": "By using this website, you agree to its terms of use. Users commit to using the website and its content in accordance with the law, this Legal Notice, and public order. Any illegal or harmful use of the website against the owner or third parties is strictly prohibited."
-    },
-    "intellectualProperty": {
-      "title": "Intellectual and Industrial Property",
-      "paragraphs": [
-        "The website, including its programming, editing, compilation, and other elements necessary for its operation, along with designs, logos, text, photographs, and graphics, are the property of Iker Romero Carames. Where content is not originally owned, necessary licenses or authorizations have been obtained from the respective authors. All website content is duly protected by intellectual and industrial property laws.",
-        "The use, reproduction, distribution, modification, alteration, or decompilation of any content, in whole or in part, without the prior written consent of Iker Romero Carames, is expressly prohibited. Any unauthorized use of the content of this website will be considered a serious infringement of intellectual and industrial property rights.",
-        "The images and other visual elements present on this website are the property of Iker Romero Carames or are used under adequate licenses or permissions. Respecting the original license terms of any third-party content, the use or reproduction of content specifically owned by Iker Romero Carames is strictly prohibited."
-      ]
-    },
-    "limitationOfLiability": {
-      "title": "Limitation of Liability",
-      "description": "The owner is not responsible for damages resulting from interference, omissions, interruptions, computer viruses, breakdowns, or disconnections due to factors beyond the owner's control."
-    },
-    "lawAndJurisdiction": {
-      "title": "Law and Jurisdiction",
-      "description": "Spanish law governs any dispute or issue related to this website or the activities on it. Both parties agree to the jurisdiction of the Courts of Spain for resolution."
-    }
   },
   "privacyPolicy": {
     "title": "Privacy Policy",

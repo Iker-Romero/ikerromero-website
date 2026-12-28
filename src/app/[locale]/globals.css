@@ -53,12 +53,14 @@
 @theme {
   --spacing-page: 6rem;
   --spacing-section: calc(var(--spacing-page) * 0.66);
+  --spacing-intro: 2rem;
 }
 
 /* --theme() instead of theme() forces inline resolution inside at-rules */
 @media (width < --theme(--breakpoint-md)) {
   :root {
     --spacing-page: 4rem;
+    --spacing-intro: 0.5rem;
   }
 }
 
@@ -96,7 +98,7 @@
     }
   }
 
-  *:focus {
+  *:focus-visible {
     outline: none;
     box-shadow:
       0 0 0 2px var(--color-primary-dark),
