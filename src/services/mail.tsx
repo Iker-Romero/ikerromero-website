@@ -6,7 +6,7 @@ type Info = {
   response: string
 }
 
-export const sendMail = async (emailHTMLString: string) => {
+export const sendMail = async (emailHTMLString: string, replyTo: string) => {
   const transporter = nodemailer.createTransport({
     service: 'gmail',
     auth: {
@@ -18,6 +18,7 @@ export const sendMail = async (emailHTMLString: string) => {
   const mailOptions = {
     from: process.env.NODEMAILER_EMAIL,
     to: EMAIL,
+    replyTo,
     subject: '✅ New Lead Contact 📲',
     html: emailHTMLString
   }

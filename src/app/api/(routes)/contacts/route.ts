@@ -17,7 +17,7 @@ export const POST = async (request: NextRequest) => {
     })
     console.log('New contact: ', newContact)
 
-    const info = await sendMail(emailHTMLString)
+    const info = await sendMail(emailHTMLString, data.email)
     console.log('Email sent: ', info.response)
 
     return NextResponse.json({ status: 200 })
