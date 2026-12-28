@@ -66,7 +66,9 @@ const LeadEmail = ({ email, message }: Props) => {
         <Heading as="h2" style={{ color: HEX_ACCENT_GOLD }}>
           Message:
         </Heading>
-        <Text style={{ color: HEX_TEXT_LIGHT }}>{message}</Text>
+        <Text style={{ color: HEX_TEXT_LIGHT, whiteSpace: 'pre-wrap' }}>
+          {message}
+        </Text>
       </Body>
     </Html>
   )
