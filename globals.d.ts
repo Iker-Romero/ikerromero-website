@@ -92,7 +92,6 @@ type Project = {
 }
 
 type Projects = {
-  title: string
   items: { [key in 'habitsflow' | 'liftlog']: Project }
 }
 

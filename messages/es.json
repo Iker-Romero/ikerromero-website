@@ -98,7 +98,6 @@
     }
   },
   "projects": {
-    "title": "Proyectos",
     "items": {
       "habitsflow": {
         "name": "HabitsFlow",
