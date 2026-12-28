@@ -31,7 +31,7 @@ const Projects = async () => {
           return (
             <ContentEntry
               key={id}
-              image={image}
+              image={typeof image === 'string' ? image : image[locale]}
               variant="project"
               title={name}
               description={description}

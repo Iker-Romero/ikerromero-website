@@ -1,8 +1,11 @@
 import { TechnologiesType } from '@/lib/types'
 
+import { Locale } from '../../../globals'
+
 type ProjectType = {
   id: string
-  image: string
+  /** One picture, or one for each language when it has text in it */
+  image: string | Record<Locale, string>
   technologies: TechnologiesType
   link?: string
 }
@@ -10,7 +13,10 @@ type ProjectType = {
 export const projects: ProjectType[] = [
   {
     id: 'habitsflow',
-    image: '/images/projects/habitsflow.webp',
+    image: {
+      en: '/images/projects/habitsflow-en.webp',
+      es: '/images/projects/habitsflow-es.webp'
+    },
     link: 'https://www.habitsflow.com',
     technologies: ['TypeScript', 'React', 'NextJS', 'Tailwind CSS', 'MongoDB']
   },
