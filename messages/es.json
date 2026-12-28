@@ -4,7 +4,7 @@
   },
   "hero": {
     "role": "Desarrollador web fullstack",
-    "description": "Construyo aplicaciones web de principio a fin: frontend, backend, pagos y despliegue. Llevo más de tres años trabajando con React, Next.js, TypeScript y Node.js.",
+    "description": "Hago aplicaciones web de principio a fin: frontend, backend, pagos y despliegue. Llevo casi cuatro años construyéndolas, con React, Next.js, TypeScript y Node.js.",
     "facts": [
       {
         "label": "Busco",
@@ -94,7 +94,7 @@
     ],
     "languages": {
       "label": "Idiomas",
-      "value": "Español (nativo), inglés (a diario) y gallego"
+      "value": "Español (nativo), gallego (nivel alto) e inglés (B2 certificado, lo uso a diario)"
     }
   },
   "projects": {
