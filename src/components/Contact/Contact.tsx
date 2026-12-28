@@ -13,7 +13,8 @@ const Contact = async ({ variant = 'component' }: Props) => {
   const locale = await getLocale()
   const messages = await getMessages(locale)
 
-  const { toast, privacyPolicy, placeholders, submit } = messages.contact
+  const { toast, privacyPolicy, placeholders, errors, submit } =
+    messages.contact
 
   const Heading = variant === 'page' ? 'h1' : 'h2'
 
@@ -26,7 +27,9 @@ const Contact = async ({ variant = 'component' }: Props) => {
       <p className="mb-4">
         {t('description')} <Email />.
       </p>
-      <ContactForm {...{ toast, privacyPolicy, placeholders, submit }} />
+      <ContactForm
+        {...{ toast, privacyPolicy, placeholders, errors, submit }}
+      />
     </section>
   )
 }

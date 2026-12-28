@@ -1,68 +1,17 @@
-import { RegisterOptions } from 'react-hook-form'
+import { ContactErrors } from '../../globals'
 
-const validations = {
-  predefined: {
-    message: {
-      required: 'Message is required',
-      minLength: {
-        value: 10,
-        message: 'Message must be at least 10 characters'
-      },
-      maxLength: {
-        value: 500,
-        message: 'Message must not exceed 500 characters'
-      }
-    },
-    privacyPolicy: {
-      required: 'You must accept the privacy policy to proceed'
-    }
-  },
+export const getContactRules = (errors: ContactErrors) => ({
   email: {
-    required: 'Email is required',
+    required: errors.emailRequired,
     pattern: {
-      value: /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,4}$/i,
-      message: 'Invalid email address'
+      value: /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i,
+      message: errors.emailInvalid
     }
   },
-  textarea: {
-    minLength: {
-      value: 10,
-      message: 'Text must be at least 10 characters'
-    },
-    maxLength: {
-      value: 500,
-      message: 'Text must not exceed 500 characters'
-    }
+  message: {
+    required: errors.messageRequired,
+    minLength: { value: 10, message: errors.messageTooShort },
+    maxLength: { value: 500, message: errors.messageTooLong }
   },
-  checkbox: { required: 'Checkbox is required' }
-}
-
-type getValidationParams = {
-  type: 'email' | 'textarea' | 'checkbox'
-  validation?: 'message' | 'privacyPolicy'
-  required?: boolean
-}
-
-export const getValidation = ({
-  type,
-  validation,
-  required
-}: getValidationParams) => {
-  const registerOptions: RegisterOptions = {}
-
-  const validationType = validations[type]
-
-  if ('pattern' in validationType) {
-    registerOptions.pattern = validationType.pattern
-  }
-
-  if (required && 'required' in validationType) {
-    registerOptions.required = validationType.required
-  }
-
-  if (validation) {
-    Object.assign(registerOptions, validations.predefined[validation])
-  }
-
-  return registerOptions
-}
+  privacyPolicyAccepted: { required: errors.privacyPolicyRequired }
+})

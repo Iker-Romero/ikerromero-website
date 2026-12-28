@@ -19,8 +19,17 @@
       "label": "I accept the",
       "anchor": "privacy policy"
     },
+    "errors": {
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email address",
+      "messageRequired": "Message is required",
+      "messageTooShort": "Message must be at least 10 characters",
+      "messageTooLong": "Message must not exceed 500 characters",
+      "privacyPolicyRequired": "You must accept the privacy policy to proceed"
+    },
     "submit": "Submit",
     "toast": {
+      "pending": "Sending...",
       "success": {
         "title": "Message Sent",
         "description": "Thank you for your interest! I will get in touch with you soon to see how we can work together."

@@ -6,24 +6,38 @@ import Contact from '../../models/Contact'
 
 export const POST = async (request: NextRequest) => {
   try {
-    const [body] = await Promise.all([request.json(), connectMongoDB()])
+    const { data, emailHTMLString } = await request.json()
 
-    const { data, emailHTMLString } = body
-
-    const newContact = await Contact.create({
-      email: data.email,
-      message: data.message,
-      privacyPolicyAccepted: data.privacyPolicyAccepted
+    const contact = new Contact({
+      email: data?.email,
+      message: data?.message,
+      privacyPolicyAccepted: data?.privacyPolicyAccepted
     })
-    console.log('New contact: ', newContact)
 
-    const info = await sendMail(emailHTMLString, data.email)
-    console.log('Email sent: ', info.response)
+    if (contact.validateSync()) {
+      return NextResponse.json({ error: 'Invalid contact' }, { status: 400 })
+    }
+
+    // The email goes out whatever happens to the database's copy: Atlas pauses a
+    // free cluster after 30 days without connections, and nothing answers there.
+    const [email, copy] = await Promise.allSettled([
+      sendMail(emailHTMLString, contact.email),
+      connectMongoDB().then(() => contact.save())
+    ])
+
+    if (copy.status === 'rejected') {
+      console.error('[contacts] The database has no copy:', copy.reason)
+    }
+
+    if (email.status === 'rejected') throw email.reason
 
     return NextResponse.json({ status: 200 })
   } catch (error) {
-    console.error(error)
+    console.error('[contacts] Error:', error)
 
-    return NextResponse.json({ error }, { status: 500 })
+    return NextResponse.json(
+      { error: 'Internal Server Error' },
+      { status: 500 }
+    )
   }
 }

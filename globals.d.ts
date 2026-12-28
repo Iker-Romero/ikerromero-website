@@ -19,6 +19,15 @@ type Placeholders = {
   message: string
 }
 
+type ContactErrors = {
+  emailRequired: string
+  emailInvalid: string
+  messageRequired: string
+  messageTooShort: string
+  messageTooLong: string
+  privacyPolicyRequired: string
+}
+
 type SuccessToast = {
   title: string
   description: string
@@ -40,8 +49,10 @@ type Contact = {
     label: string
     anchor: string
   }
+  errors: ContactErrors
   submit: string
   toast: {
+    pending: string
     success: SuccessToast
     error: ErrorToast
   }
