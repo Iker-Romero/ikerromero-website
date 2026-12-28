@@ -11,7 +11,7 @@ export const projects: ProjectType[] = [
   {
     id: 'habitsflow',
     image: '/images/projects/habitsflow.webp',
-    link: 'https://habitsflow.app',
+    link: 'https://www.habitsflow.com',
     technologies: ['TypeScript', 'React', 'NextJS', 'Tailwind CSS', 'MongoDB']
   },
   {
