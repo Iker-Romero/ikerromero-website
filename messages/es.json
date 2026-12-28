@@ -56,9 +56,10 @@
         "badge": "1000+ usuarios"
       },
       {
-        "id": "weeklyplanner",
-        "name": "Weekly Planner",
-        "description": "Herramienta de planificación para organizar rutinas y horarios semanales."
+        "id": "liftlog",
+        "name": "Lift Log",
+        "description": "La app de gimnasio con la que registro mis entrenos: 118 desde octubre de 2025. Funciona sin conexión. Hecha con agentes de IA y comprobada con más de 500 tests automáticos.",
+        "badge": "Demo"
       },
       {
         "id": "madriddelta",

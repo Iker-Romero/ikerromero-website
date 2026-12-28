@@ -56,9 +56,10 @@
         "badge": "1000+ users"
       },
       {
-        "id": "weeklyplanner",
-        "name": "Weekly Planner",
-        "description": "Planning tool for organizing weekly routines and schedules."
+        "id": "liftlog",
+        "name": "Lift Log",
+        "description": "The gym tracker I train with: 118 workouts logged since October 2025. Works offline. Built with AI coding agents and checked by 500+ automated tests.",
+        "badge": "Live demo"
       },
       {
         "id": "madriddelta",

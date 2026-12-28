@@ -21,9 +21,13 @@ export const projects: ProjectType[] = [
     technologies: ['TypeScript', 'React', 'NextJS', 'Tailwind CSS', 'MongoDB']
   },
   {
-    id: 'weeklyplanner',
-    image: '/images/projects/WeeklyPlanner-square.webp',
-    technologies: ['TypeScript', 'React', 'NextJS', 'Tailwind CSS']
+    id: 'liftlog',
+    image: {
+      en: '/images/projects/lift-log-en.webp',
+      es: '/images/projects/lift-log-es.webp'
+    },
+    link: 'https://demo.lift-log-66w.pages.dev',
+    technologies: ['TypeScript', 'React', 'Tailwind CSS', 'SQLite']
   },
   {
     id: 'madriddelta',
