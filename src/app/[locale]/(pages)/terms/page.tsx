@@ -1,6 +1,6 @@
 import Email from '@/components/Email/Email'
 import ObjectList from '@/components/ObjectList/ObjectList'
-import { LONG_FULL_NAME, NATIONAL_ID } from 'consts'
+import { LONG_FULL_NAME } from 'consts'
 import { getMessages } from 'i18n'
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server'
 
@@ -22,10 +22,6 @@ const Terms = async ({ params: { locale } }: Props) => {
     {
       key: ownershipData.bulletPoints.owner.key,
       value: LONG_FULL_NAME
-    },
-    {
-      key: ownershipData.bulletPoints.nationalID.key,
-      value: NATIONAL_ID
     },
     {
       key: ownershipData.bulletPoints.address.key,
