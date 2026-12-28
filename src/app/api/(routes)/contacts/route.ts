@@ -10,20 +10,21 @@ export const POST = async (request: NextRequest) => {
 
     const { data, emailHTMLString } = body
 
-    const newContact = await Contact.create({
+    await Contact.create({
       email: data.email,
       message: data.message,
       privacyPolicyAccepted: data.privacyPolicyAccepted
     })
-    console.log('New contact: ', newContact)
 
-    const info = await sendMail(emailHTMLString, data.email)
-    console.log('Email sent: ', info.response)
+    await sendMail(emailHTMLString, data.email)
 
     return NextResponse.json({ status: 200 })
   } catch (error) {
-    console.error(error)
+    console.error('[contacts] Error:', error)
 
-    return NextResponse.json({ error }, { status: 500 })
+    return NextResponse.json(
+      { error: 'Internal Server Error' },
+      { status: 500 }
+    )
   }
 }
