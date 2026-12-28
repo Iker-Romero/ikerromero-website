@@ -11,7 +11,7 @@ export const getContactRules = (errors: ContactErrors) => ({
   message: {
     required: errors.messageRequired,
     minLength: { value: 10, message: errors.messageTooShort },
-    maxLength: { value: 500, message: errors.messageTooLong }
+    maxLength: { value: 5000, message: errors.messageTooLong }
   },
   privacyPolicyAccepted: { required: errors.privacyPolicyRequired }
 })

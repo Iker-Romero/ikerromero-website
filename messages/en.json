@@ -24,7 +24,7 @@
       "emailInvalid": "Invalid email address",
       "messageRequired": "Message is required",
       "messageTooShort": "Message must be at least 10 characters",
-      "messageTooLong": "Message must not exceed 500 characters",
+      "messageTooLong": "Message must not exceed 5,000 characters",
       "privacyPolicyRequired": "You must accept the privacy policy to proceed"
     },
     "submit": "Submit",
