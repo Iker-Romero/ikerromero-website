@@ -3,7 +3,7 @@
     "metaDescription": "Desarrollador web fullstack en España. Diseño, construyo y opero aplicaciones web en producción de extremo a extremo. Fundador de HabitsFlow (más de 1000 usuarios)."
   },
   "hero": {
-    "description": "Desarrollador web fullstack basado en España. Diseño, construyo y opero aplicaciones web en producción de extremo a extremo — frontend, backend, despliegue, monitorización."
+    "description": "Desarrollador web fullstack basado en España. Diseño, construyo y opero aplicaciones web en producción de extremo a extremo — frontend, backend, despliegue, monitorización. Desarrollo con IA: Claude Code a diario desde 2025, tras años programando sin agentes. Cuestiono el plan primero y exijo tests que prueben el resultado."
   },
   "contact": {
     "CTA": "Comencemos",
@@ -52,13 +52,14 @@
       {
         "id": "habitsflow",
         "name": "HabitsFlow",
-        "description": "App de seguimiento de hábitos con más de 1000 usuarios registrados. App web en producción, app móvil próximamente en Google Play.",
+        "description": "App de seguimiento de hábitos con más de 1000 usuarios registrados. App web en producción.",
         "badge": "1000+ usuarios"
       },
       {
-        "id": "weeklyplanner",
-        "name": "Weekly Planner",
-        "description": "Herramienta de planificación para organizar rutinas y horarios semanales."
+        "id": "liftlog",
+        "name": "Lift Log",
+        "description": "La app de gimnasio con la que registro mis entrenos: 118 desde octubre de 2025. Funciona sin conexión. Hecha con agentes de IA y comprobada con más de 500 tests automáticos.",
+        "badge": "Demo"
       },
       {
         "id": "madriddelta",
