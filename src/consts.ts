@@ -11,7 +11,7 @@ export const SURNAME = 'Romero'
 export const FULL_NAME = `${NAME} ${SURNAME}`
 export const LONG_FULL_NAME = `${FULL_NAME} Caramés`
 export const NATIONAL_ID = process.env.NEXT_PUBLIC_NATIONAL_ID || ''
-export const EMAIL = 'ikerromeroweb@gmail.com'
+export const EMAIL = 'ikersoftdev@gmail.com'
 
 // Metadata
 
