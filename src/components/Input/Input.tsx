@@ -1,8 +1,7 @@
 'use client'
 
 import ErrorMessage from '@/components/ErrorMessage/ErrorMessage'
-import { useFormContext } from 'react-hook-form'
-import { getValidation } from 'utils/validation'
+import { RegisterOptions, useFormContext } from 'react-hook-form'
 
 type Props = {
   type?: 'email'
@@ -10,7 +9,7 @@ type Props = {
   name?: string
   placeholder?: string
   label?: string
-  required?: boolean
+  rules?: RegisterOptions
 }
 
 const Input = ({
@@ -19,7 +18,7 @@ const Input = ({
   name,
   placeholder,
   label,
-  required
+  rules
 }: Props) => {
   const { register } = useFormContext() || {}
 
@@ -30,9 +29,7 @@ const Input = ({
       {label && <label htmlFor={id}>{label}</label>}
       <input
         {...{ id, type, placeholder }}
-        {...(name && type && register
-          ? register(name, getValidation({ type, required }))
-          : {})}
+        {...(name && register ? register(name, rules) : {})}
         className="w-full py-2 px-4 bg-primary-dark text-text-light border-none rounded-md placeholder:text-text-dark"
       />
       <ErrorMessage {...{ name }} />

@@ -1,20 +1,18 @@
 'use client'
 
 import { ReactNode } from 'react'
-import { useFormContext } from 'react-hook-form'
-import { getValidation } from 'utils/validation'
+import { RegisterOptions, useFormContext } from 'react-hook-form'
 
 import ErrorMessage from '../ErrorMessage/ErrorMessage'
 
 type Props = {
   name: string
   label: string | ReactNode
-  validation?: 'privacyPolicy'
-  required?: boolean
+  rules?: RegisterOptions
   id?: string
 }
 
-const Checkbox = ({ name, required, id: idProp, label, validation }: Props) => {
+const Checkbox = ({ name, rules, id: idProp, label }: Props) => {
   const { register } = useFormContext()
 
   const id = idProp || name
@@ -26,12 +24,7 @@ const Checkbox = ({ name, required, id: idProp, label, validation }: Props) => {
           className="custom-checkbox appearance-none w-5 h-5"
           type="checkbox"
           {...{ id }}
-          {...(name && register
-            ? register(
-                name,
-                getValidation({ validation, type: 'checkbox', required })
-              )
-            : {})}
+          {...(name && register ? register(name, rules) : {})}
         />
         {label && <label htmlFor={id}>{label}</label>}
       </div>

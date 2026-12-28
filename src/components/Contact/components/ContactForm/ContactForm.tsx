@@ -15,6 +15,9 @@ import { useForm } from 'react-hook-form'
 import { ToastContainer, toast } from 'react-toastify'
 import 'react-toastify/dist/ReactToastify.css'
 import { axiosClient } from 'services/axiosClient'
+import { getContactRules } from 'utils/validation'
+
+import { ContactErrors } from '../../../../../globals'
 
 type FormValues = {
   email: string
@@ -24,6 +27,7 @@ type FormValues = {
 
 type Props = {
   toast: {
+    pending: string
     success: {
       title: string
       description: string
@@ -44,6 +48,7 @@ type Props = {
     email: string
     message: string
   }
+  errors: ContactErrors
   submit: string
 }
 
@@ -51,6 +56,7 @@ const ContactForm = ({
   toast: toastMessages,
   privacyPolicy,
   placeholders,
+  errors,
   submit
 }: Props) => {
   const methods = useForm<FormValues>({
@@ -62,6 +68,8 @@ const ContactForm = ({
       privacyPolicyAccepted: false
     }
   })
+
+  const rules = getContactRules(errors)
 
   const [submitDisabled, setSubmitDisabled] = useState(false)
 
@@ -79,7 +87,7 @@ const ContactForm = ({
           emailHTMLString
         }),
         {
-          pending: 'Sending...',
+          pending: toastMessages.pending,
           success: {
             render: () => (
               <div className="toast-content">
@@ -124,13 +132,12 @@ const ContactForm = ({
           type="email"
           name="email"
           placeholder={placeholders.email}
-          required
+          rules={rules.email}
         />
         <Textarea
           name="message"
           placeholder={placeholders.message}
-          validation="message"
-          required
+          rules={rules.message}
         />
         <Checkbox
           label={
@@ -139,8 +146,7 @@ const ContactForm = ({
             </span>
           }
           name="privacyPolicyAccepted"
-          validation="privacyPolicy"
-          required
+          rules={rules.privacyPolicyAccepted}
         />
         <Button
           id="contactFormSubmitButton"
