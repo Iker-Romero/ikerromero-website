@@ -34,7 +34,7 @@ const Project = async ({ id }: Props) => {
       </div>
       <p>{description}</p>
       <p className="text-sm text-text-medium">{technologies.join(', ')}</p>
-      <Link href={link} target="_blank" variant="action">
+      <Link href={link} target="_blank" variant="action" className="mt-auto">
         {linkText}
         <ExternalLink aria-hidden className="size-4" />
       </Link>
