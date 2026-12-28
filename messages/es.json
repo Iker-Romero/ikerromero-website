@@ -114,6 +114,83 @@
       }
     }
   },
+  "story": [
+    {
+      "title": "La noche en que se registraron 200 personas",
+      "paragraphs": [
+        "En octubre de 2024, un youtuber al que había contratado publicó un vídeo sobre HabitsFlow. A la mañana siguiente tenía más de 200 usuarios nuevos.",
+        "Ese mismo día vi que algo iba mal. Algunas personas creaban un hábito y no podían empezarlo hasta el día siguiente. La app no mostraba ningún error, y en mi ordenador funcionaba."
+      ]
+    },
+    {
+      "title": "La app creía que era ayer",
+      "paragraphs": [
+        "El formulario guardaba la fecha como un día sin más, por ejemplo 2024-10-06. JavaScript lo lee como la medianoche en UTC. En ese momento en España ya es día 6, pero en América todavía es la tarde del día 5.",
+        "Para que el campo pusiera «Hoy» había que elegir el día siguiente. Así que el hábito empezaba un día tarde."
+      ],
+      "clocks": {
+        "moment": "2024-10-06 es medianoche en UTC",
+        "places": {
+          "madrid": "Madrid",
+          "mexico": "Ciudad de México"
+        },
+        "days": {
+          "fifth": "5 oct",
+          "sixth": "6 oct"
+        },
+        "shown": {
+          "madrid": "6 oct, hoy",
+          "mexico": "5 oct, ayer"
+        },
+        "caption": "El mismo momento en dos sitios. En Madrid ya ha empezado el día 6. En Ciudad de México todavía es día 5, así que el campo de la fecha mostraba el día de ayer."
+      }
+    },
+    {
+      "title": "Cómo lo arreglé",
+      "paragraphs": [
+        "Al día siguiente cambié cómo funcionaba. Ahora la app envía el momento exacto y la zona horaria del usuario, y el servidor calcula qué día es para esa persona. Añadí tests con la zona horaria de México."
+      ]
+    },
+    {
+      "title": "Qué aprendí",
+      "paragraphs": [
+        "Solo había probado la app desde España, donde este fallo nunca aparece. Si mis usuarios viven en otras zonas horarias, no basta con que a mí me funcione."
+      ]
+    }
+  ],
+  "agents": {
+    "title": "Cómo trabajo con agentes de IA",
+    "paragraphs": [
+      "Uso Claude Code a diario desde 2025, después de años programando sin agentes.",
+      "Un ejemplo de Lift Log, la app de gimnasio que está más abajo: quería cambiar los entrenos de mi móvil con solo pedírselo al agente."
+    ],
+    "steps": [
+      {
+        "title": "Cuestiono el plan",
+        "paragraphs": [
+          "Mi primera idea era un servidor MCP. Al repasar el plan vi que no lo necesitaba: el agente puede copiar por USB la base de datos de la app y trabajar sobre la copia."
+        ]
+      },
+      {
+        "title": "Yo tengo la última palabra",
+        "paragraphs": [
+          "El agente me enseña exactamente qué va a cambiar. Solo escribe los datos en el móvil cuando le digo que sí."
+        ]
+      },
+      {
+        "title": "Pido pruebas",
+        "paragraphs": [
+          "Probamos lo que podía salir mal: que los datos del móvil cambiaran mientras tanto, que la app se cerrara a mitad de guardar y que hubiera que restaurar una copia en un móvil nuevo."
+        ]
+      },
+      {
+        "title": "Otros proyectos",
+        "paragraphs": [
+          "Un solver de póker en Rust, con más de 1.100 tests, y una IA de Catan que aprende a jugar sola. Yo decidí qué hacer y los agentes escribieron el código."
+        ]
+      }
+    ]
+  },
   "footer": {
     "title": "Contacto",
     "text": "La mejor forma de contactar conmigo es por correo.",

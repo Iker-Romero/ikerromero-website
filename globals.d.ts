@@ -96,6 +96,27 @@ type Projects = {
   items: { [key in 'habitsflow' | 'liftlog']: Project }
 }
 
+// Story and agents (sections with a title on the left and text on the right)
+type Clocks = {
+  moment: string
+  places: { madrid: string; mexico: string }
+  days: { fifth: string; sixth: string }
+  shown: { madrid: string; mexico: string }
+  caption: string
+}
+
+type Part = {
+  title: string
+  paragraphs: string[]
+  clocks?: Clocks
+}
+
+type Agents = {
+  title: string
+  paragraphs: string[]
+  steps: Part[]
+}
+
 // Footer
 type Footer = {
   title: string
@@ -140,6 +161,8 @@ type Messages = {
   benefits: Benefits
   experience: Experience
   projects: Projects
+  story: Part[]
+  agents: Agents
   footer: Footer
   privacyPolicy: PrivacyPolicy
 }

@@ -114,6 +114,83 @@
       }
     }
   },
+  "story": [
+    {
+      "title": "The night 200 people signed up",
+      "paragraphs": [
+        "In October 2024 a YouTuber I had hired published a video about HabitsFlow. The next morning I had more than 200 new users.",
+        "That same day I saw that something was wrong. Some people created a habit and couldn’t start it until the next day. The app showed no error, and on my computer it worked."
+      ]
+    },
+    {
+      "title": "The app thought it was yesterday",
+      "paragraphs": [
+        "The form kept the date as a plain day, such as 2024-10-06. JavaScript reads that as midnight UTC. At that moment it’s already the 6th in Spain, but in the Americas it’s still the evening of the 5th.",
+        "To make the field say “Today”, people had to choose tomorrow. So their habit started a day late."
+      ],
+      "clocks": {
+        "moment": "2024-10-06 is midnight UTC",
+        "places": {
+          "madrid": "Madrid",
+          "mexico": "Mexico City"
+        },
+        "days": {
+          "fifth": "5 Oct",
+          "sixth": "6 Oct"
+        },
+        "shown": {
+          "madrid": "6 Oct, today",
+          "mexico": "5 Oct, yesterday"
+        },
+        "caption": "The same moment in two places. In Madrid the 6th has already started. In Mexico City it is still the 5th, so the date field showed yesterday."
+      }
+    },
+    {
+      "title": "How I fixed it",
+      "paragraphs": [
+        "The next day I changed how it works. Now the app sends the exact moment and the user’s time zone, and the server works out which day it is for that person. I added tests with Mexico’s time zone."
+      ]
+    },
+    {
+      "title": "What I learned",
+      "paragraphs": [
+        "I had only tested the app from Spain, where this bug never shows. If my users live in other time zones, it’s not enough that it works for me."
+      ]
+    }
+  ],
+  "agents": {
+    "title": "How I work with coding agents",
+    "paragraphs": [
+      "I’ve used Claude Code every day since 2025, after years of writing code without agents.",
+      "An example from Lift Log, the gym tracker below: I wanted to change the workouts on my phone just by asking the agent."
+    ],
+    "steps": [
+      {
+        "title": "I question the plan",
+        "paragraphs": [
+          "My first idea was an MCP server. When we went through the plan, it turned out that I didn’t need one: the agent can copy the app’s database from the phone over USB and work on the copy."
+        ]
+      },
+      {
+        "title": "I have the last word",
+        "paragraphs": [
+          "The agent shows me exactly what will change. It writes the data back to the phone only after I say yes."
+        ]
+      },
+      {
+        "title": "I ask for proof",
+        "paragraphs": [
+          "We tested what could go wrong: the data changing on the phone in the meantime, the app closing halfway through a save, and a backup restored on a new phone."
+        ]
+      },
+      {
+        "title": "Other projects",
+        "paragraphs": [
+          "A poker solver in Rust, with more than 1,100 tests, and a Catan AI that teaches itself to play. I decided what to build, and agents wrote the code."
+        ]
+      }
+    ]
+  },
   "footer": {
     "title": "Contact",
     "text": "Email is the best way to reach me.",
