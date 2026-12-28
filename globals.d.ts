@@ -116,7 +116,7 @@ type Terms = {
   metaDescription: string
   ownership: SectionDetails & {
     bulletPoints: {
-      [key in 'owner' | 'nationalID' | 'address']: {
+      [key in 'owner' | 'address']: {
         key: string
         value: string
       }

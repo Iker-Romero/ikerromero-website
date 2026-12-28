@@ -96,7 +96,6 @@
       "title": "Website Ownership",
       "bulletPoints": {
         "owner": { "key": "Owner" },
-        "nationalID": { "key": "National ID" },
         "address": { "key": "Address", "value": "Spain" }
       }
     },

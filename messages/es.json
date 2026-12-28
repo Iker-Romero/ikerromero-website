@@ -96,7 +96,6 @@
       "title": "Propiedad del Sitio Web",
       "bulletPoints": {
         "owner": { "key": "Propietario" },
-        "nationalID": { "key": "ID Nacional" },
         "address": { "key": "Dirección", "value": "España" }
       }
     },
