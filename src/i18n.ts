@@ -4,14 +4,16 @@ import { notFound } from 'next/navigation'
 import { Locale, Messages } from '../globals'
 import { locales } from './consts'
 
-export default getRequestConfig(async ({ locale }) => {
-  // Validate that the incoming `locale` parameter is valid
+const loadMessages = async (locale: Locale) => {
+  // It comes from the address. For /cv.pdf, which the middleware lets through,
+  // it's "cv.pdf".
   if (!locales.includes(locale)) notFound()
 
-  return {
-    messages: (await import(`../messages/${locale}.json`)).default
-  }
-})
+  return (await import(`../messages/${locale}.json`)).default
+}
 
-export const getMessages = async (locale: Locale): Promise<Messages> =>
-  (await import(`../messages/${locale}.json`)).default
+export default getRequestConfig(async ({ locale }) => ({
+  messages: await loadMessages(locale)
+}))
+
+export const getMessages: (locale: Locale) => Promise<Messages> = loadMessages
