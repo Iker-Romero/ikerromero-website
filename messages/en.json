@@ -152,7 +152,7 @@
     },
     "dataStorage": {
       "title": "Data Storage",
-      "description": "I use secure systems such as MongoDB for data storage and Gmail along with Nodemailer for email communications. These tools are essential for operating my website and responding to your requests, without sharing your data with unrelated third parties."
+      "description": "The messages you send through the contact form reach me by email, through Gmail. This website doesn't keep a copy of them. I don't share your data with unrelated third parties."
     },
     "security": {
       "title": "Security",

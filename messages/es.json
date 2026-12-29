@@ -152,7 +152,7 @@
     },
     "dataStorage": {
       "title": "Almacenamiento de Datos",
-      "description": "Utilizo sistemas seguros como MongoDB para el almacenamiento de datos y Gmail junto con Nodemailer para las comunicaciones por correo electrónico. Estas herramientas son esenciales para operar mi sitio web y responder a tus solicitudes, sin compartir tus datos con terceros no relacionados."
+      "description": "Los mensajes que envías con el formulario de contacto me llegan por correo electrónico, a través de Gmail. Esta web no guarda ninguna copia. No comparto tus datos con terceros no relacionados."
     },
     "security": {
       "title": "Seguridad",
