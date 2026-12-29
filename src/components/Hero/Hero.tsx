@@ -1,13 +1,15 @@
+import { buttonVariants } from '@/components/Button/Button'
 import Link from '@/components/Link/Link'
 import Photo from '@/components/Photo/Photo'
 import { cn } from '@/lib/utils'
-import { CV_URL, EMAIL, FULL_NAME } from 'consts'
+import { CV_PATHS, EMAIL, FULL_NAME } from 'consts'
 import { getMessages } from 'i18n'
 import { FileText, Mail } from 'lucide-react'
 import { getLocale } from 'next-intl/server'
 
 const Hero = async () => {
-  const { hero } = await getMessages(await getLocale())
+  const locale = await getLocale()
+  const { hero } = await getMessages(locale)
 
   return (
     <section className="grid grid-cols-[5.5rem_1fr] md:grid-cols-[1fr_17.5rem] gap-x-4 md:gap-x-12 gap-y-4 md:gap-y-6">
@@ -40,10 +42,15 @@ const Hero = async () => {
           <Mail aria-hidden className="size-5" />
           {hero.email}
         </Link>
-        <Link href={CV_URL} target="_blank" variant="callToActionSecondary">
+        {/* Not a Link, which would look for the file inside /en or /es */}
+        <a
+          href={CV_PATHS[locale]}
+          target="_blank"
+          className={buttonVariants({ variant: 'callToActionSecondary' })}
+        >
           <FileText aria-hidden className="size-5" />
           {hero.cv}
-        </Link>
+        </a>
       </div>
     </section>
   )

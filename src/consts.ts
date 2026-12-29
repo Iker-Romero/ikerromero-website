@@ -17,8 +17,10 @@ export const LONG_FULL_NAME = `${FULL_NAME} Caramés`
 export const EMAIL = 'ikersoftdev@gmail.com'
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/ikerromerodev'
 export const GITHUB_URL = 'https://github.com/Iker-Romero'
-// LinkedIn, until the site has a CV of its own
-export const CV_URL = LINKEDIN_URL
+export const CV_PATHS: Record<string, string> = {
+  en: '/Iker-Romero-CV.pdf',
+  es: '/Iker-Romero-CV-ES.pdf'
+}
 
 // Metadata
 
