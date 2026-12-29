@@ -10,5 +10,7 @@ import { redirect, usePathname } from 'next/navigation'
 export default function NotFound() {
   const pathname = usePathname()
 
-  redirect(defaultLocale + pathname)
+  // From the root. Without the first slash, /foo/bar.txt went to
+  // /foo/en/foo/bar.txt, which isn't found either, and so on forever.
+  redirect(`/${defaultLocale}${pathname}`)
 }
