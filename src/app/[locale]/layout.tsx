@@ -28,29 +28,24 @@ export const generateMetadata = async ({ params: { locale } }: Props) => {
 
   const title = FULL_NAME
   const description = t('metaDescription')
+  const alternates = getAlternates({ locale, pathname: '' })
 
   return {
     title,
     description,
     metadataBase: new URL(BASE_URL),
-    alternates: getAlternates({ locale, pathname: '' }),
+    alternates,
     openGraph: {
       type: 'website',
-      url: BASE_URL,
+      // This language's page. Facebook takes the texts from this address, and the
+      // root would send it to the English page.
+      url: alternates.canonical,
       locale,
       title,
       description,
       images: [
-        {
-          url: '/images/iker/ratio2-closeupShot-v2.webp',
-          width: 1200,
-          height: 600
-        },
-        {
-          url: '/images/iker/ratio1-closeupShot-v2.webp',
-          width: 800,
-          height: 800
-        }
+        // LinkedIn asks for at least 1200x627, and not every app shows a WebP
+        { url: '/images/iker/link-preview.jpg', width: 1200, height: 630 }
       ]
     }
   }
