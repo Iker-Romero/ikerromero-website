@@ -22,8 +22,7 @@
     "baseUrl": "./src",
     "paths": {
       "@/components/*": ["components/*"],
-      "@/lib/*": ["lib/*"],
-      "@/api/*": ["app/api/*"]
+      "@/lib/*": ["lib/*"]
     }
   },
   "include": [

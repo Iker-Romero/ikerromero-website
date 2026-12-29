@@ -5,6 +5,7 @@ type Props = {
 const GitHub = ({ className }: Props) => {
   return (
     <svg
+      aria-hidden
       className={className}
       viewBox="0 0 496 512"
       xmlns="http://www.w3.org/2000/svg"

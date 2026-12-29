@@ -1,178 +1,161 @@
 {
   "home": {
-    "metaDescription": "Desarrollador web fullstack en España. Diseño, construyo y opero aplicaciones web en producción de extremo a extremo. Fundador de HabitsFlow (más de 1000 usuarios)."
+    "metaDescription": "Desarrollador web fullstack. Busco trabajo en un equipo de producto. Diseñé, programé y lancé yo solo HabitsFlow (más de 1.000 usuarios), con React, Next.js, TypeScript y Node.js."
   },
   "hero": {
-    "description": "Desarrollador web fullstack basado en España. Diseño, construyo y opero aplicaciones web en producción de extremo a extremo — frontend, backend, despliegue, monitorización. Desarrollo con IA: Claude Code a diario desde 2025, tras años programando sin agentes. Cuestiono el plan primero y exijo tests que prueben el resultado."
-  },
-  "contact": {
-    "CTA": "Comencemos",
-    "title": "Hablemos de tu proyecto",
-    "metaTitle": "Contacto | Iker Romero",
-    "description": "Rellena el formulario o envíame un mensaje a ",
-    "metaDescription": "Demos vida a tu proyecto. Ponte en contacto para discutir tus necesidades de diseño y desarrollo web. Completa el formulario o envíame un mensaje directamente.",
-    "placeholders": {
-      "email": "Correo electrónico",
-      "message": "Cuéntame sobre tu proyecto"
-    },
-    "privacyPolicy": {
-      "label": "Acepto la",
-      "anchor": "política de privacidad"
-    },
-    "errors": {
-      "emailRequired": "Escribe tu correo electrónico",
-      "emailInvalid": "El correo electrónico no es válido",
-      "messageRequired": "Escribe un mensaje",
-      "messageTooShort": "El mensaje debe tener al menos 10 caracteres",
-      "messageTooLong": "El mensaje no puede pasar de 5000 caracteres",
-      "privacyPolicyRequired": "Acepta la política de privacidad para continuar"
-    },
-    "submit": "Enviar",
-    "toast": {
-      "pending": "Enviando...",
-      "success": {
-        "title": "Mensaje enviado",
-        "description": "¡Gracias por tu interés! Me pondré en contacto contigo pronto para ver cómo podemos trabajar juntos."
+    "role": "Desarrollador web fullstack",
+    "description": "Hago aplicaciones web de principio a fin: frontend, backend, pagos y despliegue. Llevo casi cuatro años construyéndolas, con React, Next.js, TypeScript y Node.js.",
+    "facts": [
+      {
+        "label": "Busco",
+        "value": "Trabajo en un equipo de producto"
       },
-      "error": {
-        "title": "Error",
-        "description": {
-          "part1": "Hubo un problema al enviar tu mensaje. Por favor, envíame un correo a",
-          "part2": "o intenta nuevamente más tarde."
-        }
+      {
+        "label": "Dónde",
+        "value": "En remoto, o presencial en toda la UE o Suiza"
+      },
+      {
+        "label": "Visado",
+        "value": "No lo necesito, soy ciudadano de la UE"
+      },
+      {
+        "label": "Empiezo",
+        "value": "De inmediato"
+      }
+    ],
+    "email": "Escríbeme",
+    "cv": "CV"
+  },
+  "experience": {
+    "title": "Experiencia",
+    "jobs": [
+      {
+        "dates": "Desde enero de 2024",
+        "role": "Fundador y desarrollador",
+        "company": "HabitsFlow",
+        "description": "Mi propio producto, desde el primer diseño hasta los pagos y la versión en inglés."
+      },
+      {
+        "dates": "Junio a agosto de 2023",
+        "role": "Desarrollador web fullstack freelance",
+        "company": "Madrid Delta",
+        "description": "Un sistema interno de reservas y rankings para una academia de las Fuerzas de Seguridad del Estado, con datos sensibles de usuarios. Me llamaron para terminarlo, en un equipo de dos. Escribí a mano cerca de la mitad del código, front y back."
+      },
+      {
+        "dates": "Enero de 2023 a marzo de 2024",
+        "role": "Desarrollador web front-end",
+        "company": "Triskell Software, en remoto",
+        "description": "Colaboré en la nueva interfaz web de su software de gestión de cartera de proyectos."
+      },
+      {
+        "dates": "2022",
+        "role": "Bootcamp de Desarrollo Web Full Stack",
+        "company": "NEOLAND, Madrid",
+        "description": "Top de la promoción."
+      }
+    ],
+    "languages": {
+      "label": "Idiomas",
+      "value": "Español (nativo), gallego (nivel alto) e inglés (B2 certificado, lo uso a diario)"
+    }
+  },
+  "projects": {
+    "items": {
+      "habitsflow": {
+        "name": "HabitsFlow",
+        "badge": "Más de 1.000 usuarios",
+        "description": "Una app de hábitos que diseñé, programé y lancé yo solo: frontend, backend y suscripciones con Stripe. La hice antes de usar agentes de IA.",
+        "linkText": "Abrir habitsflow.com"
+      },
+      "liftlog": {
+        "name": "Lift Log",
+        "badge": "118 entrenos registrados",
+        "description": "La app de gimnasio con la que entreno desde octubre de 2025. Funciona sin conexión. El código lo escribieron agentes de IA: yo decido qué hacer, cuestiono su plan y pido tests. Ya hay más de 500.",
+        "linkText": "Abrir la demo"
       }
     }
   },
-  "experience": {
-    "title": "Experiencia laboral",
-    "jobs": [
-      {
-        "id": 1,
-        "datesRange": "Enero 2023 - Marzo 2024",
-        "role": "Desarrollador Web Front-end",
-        "company": "Triskell Software",
-        "description": "He colaborado con un talentoso equipo en el desarrollo de una nueva interfaz web moderna y eficiente. Mejorando así la experiencia de usuario y optimizando el rendimiento del software de gestión de cartera de proyectos de Triskell."
+  "story": [
+    {
+      "title": "La noche en que se registraron 200 personas",
+      "paragraphs": [
+        "En octubre de 2024, un youtuber al que había contratado publicó un vídeo sobre HabitsFlow. A la mañana siguiente tenía más de 200 usuarios nuevos.",
+        "Ese mismo día vi que algo iba mal. Algunas personas creaban un hábito y no podían empezarlo hasta el día siguiente. La app no mostraba ningún error, y en mi ordenador funcionaba."
+      ]
+    },
+    {
+      "title": "La app creía que era ayer",
+      "paragraphs": [
+        "El formulario guardaba la fecha como un día sin más, por ejemplo 2024-10-06. JavaScript lo lee como la medianoche en UTC. En ese momento en España ya es día 6, pero en América todavía es la tarde del día 5.",
+        "Para que el campo pusiera «Hoy» había que elegir el día siguiente. Así que el hábito empezaba un día tarde."
+      ],
+      "clocks": {
+        "moment": "2024-10-06 es medianoche en UTC",
+        "places": {
+          "madrid": "Madrid",
+          "mexico": "Ciudad de México"
+        },
+        "days": {
+          "fifth": "5 oct",
+          "sixth": "6 oct"
+        },
+        "shown": {
+          "madrid": "6 oct, hoy",
+          "mexico": "5 oct, ayer"
+        },
+        "caption": "El mismo momento en dos sitios. En Madrid ya ha empezado el día 6. En Ciudad de México todavía es día 5, así que el campo de la fecha mostraba el día de ayer."
       }
-    ]
-  },
-  "projects": {
-    "title": "Proyectos",
-    "items": [
+    },
+    {
+      "title": "Cómo lo arreglé",
+      "paragraphs": [
+        "Al día siguiente cambié cómo funcionaba. Ahora la app envía el momento exacto y la zona horaria del usuario, y el servidor calcula qué día es para esa persona. Añadí tests con la zona horaria de México."
+      ]
+    },
+    {
+      "title": "Qué aprendí",
+      "paragraphs": [
+        "Solo había probado la app desde España, donde este fallo nunca aparece. Si mis usuarios viven en otras zonas horarias, no basta con que a mí me funcione."
+      ]
+    }
+  ],
+  "agents": {
+    "title": "Cómo trabajo con agentes de IA",
+    "paragraphs": [
+      "Uso Claude Code a diario desde 2025, después de años programando sin agentes.",
+      "Un ejemplo de Lift Log, la app de gimnasio que está más abajo: quería cambiar los entrenos de mi móvil con solo pedírselo al agente."
+    ],
+    "steps": [
       {
-        "id": "habitsflow",
-        "name": "HabitsFlow",
-        "description": "App de seguimiento de hábitos con más de 1000 usuarios registrados. App web en producción.",
-        "badge": "1000+ usuarios"
+        "title": "Cuestiono el plan",
+        "paragraphs": [
+          "Mi primera idea era un servidor MCP. Al repasar el plan vi que no lo necesitaba: el agente puede copiar por USB la base de datos de la app y trabajar sobre la copia."
+        ]
       },
       {
-        "id": "liftlog",
-        "name": "Lift Log",
-        "description": "La app de gimnasio con la que registro mis entrenos: 118 desde octubre de 2025. Funciona sin conexión. Hecha con agentes de IA y comprobada con más de 500 tests automáticos.",
-        "badge": "Demo"
+        "title": "Yo tengo la última palabra",
+        "paragraphs": [
+          "El agente me enseña exactamente qué va a cambiar. Solo escribe los datos en el móvil cuando le digo que sí."
+        ]
       },
       {
-        "id": "madriddelta",
-        "name": "Madrid Delta",
-        "description": "Sistema interno de reservas y rankings para academia de formación de las Fuerzas de Seguridad del Estado. Trabajo por contrato, equipo de 2.",
-        "badge": "Contrato"
+        "title": "Pido pruebas",
+        "paragraphs": [
+          "Probamos lo que podía salir mal: que los datos del móvil cambiaran mientras tanto, que la app se cerrara a mitad de guardar y que hubiera que restaurar una copia en un móvil nuevo."
+        ]
+      },
+      {
+        "title": "Otros proyectos",
+        "paragraphs": [
+          "Un solver de póker en Rust, con más de 1.100 tests, y una IA de Catan que aprende a jugar sola. Yo decidí qué hacer y los agentes escribieron el código."
+        ]
       }
     ]
   },
   "footer": {
-    "aboutMe": { "title": "Sobre mí" },
-    "legal": {
-      "title": "Legal",
-      "links": [
-        { "id": 1, "name": "Aviso legal" },
-        { "id": 2, "name": "Política de privacidad" }
-      ]
-    },
+    "title": "Contacto",
+    "text": "La mejor forma de contactar conmigo es por correo.",
     "copyright": "© 2023-presente Iker Romero. Todos los derechos reservados."
-  },
-  "terms": {
-    "title": "Aviso Legal",
-    "metaDescription": "Explora los términos legales que rigen el uso de los servicios de diseño web de Iker Romero, incluyendo la propiedad del sitio web, términos de uso y derechos de propiedad intelectual.",
-    "ownership": {
-      "title": "Propiedad del Sitio Web",
-      "bulletPoints": {
-        "owner": { "key": "Propietario" },
-        "address": { "key": "Dirección", "value": "España" }
-      }
-    },
-    "purposeOfTheWebsite": {
-      "title": "Propósito del Sitio Web",
-      "description": "El propósito de este sitio web es presentar a los posibles clientes el calibre de proyectos que creo. También ofrece una vía para aquellos interesados en mis servicios para conectarse conmigo."
-    },
-    "termsOfUser": {
-      "title": "Términos de Uso",
-      "description": "Al usar este sitio web, aceptas sus términos de uso. Los usuarios se comprometen a utilizar el sitio web y su contenido de acuerdo con la ley, este Aviso Legal y el orden público. Está estrictamente prohibido cualquier uso ilegal o perjudicial del sitio web, en contra del propietario o terceros."
-    },
-    "intellectualProperty": {
-      "title": "Propiedad Intelectual e Industrial",
-      "paragraphs": [
-        "El sitio web, que incluye su programación, edición, compilación y otros elementos necesarios para su funcionamiento, junto con diseños, logos, texto, fotografías y gráficos, son propiedad de Iker Romero Carames. En los casos en que el contenido no sea de propiedad original, se han obtenido las licencias o autorizaciones necesarias de los respectivos autores. Todo el contenido del sitio web está debidamente protegido por las leyes de propiedad intelectual e industrial.",
-        "Está expresamente prohibido el uso, reproducción, distribución, modificación, alteración o descompilación de cualquier contenido, ya sea en su totalidad o en parte, sin el previo consentimiento por escrito de Iker Romero Carames. Cualquier uso no autorizado del contenido de este sitio web será considerado como una infracción grave de los derechos de propiedad intelectual e industrial.",
-        "Las imágenes y otros elementos visuales presentes en este sitio web son propiedad de Iker Romero Carames o se utilizan bajo licencias o permisos adecuados. Respetando los términos de licencia originales de cualquier contenido de terceros, está estrictamente prohibido el uso o reproducción de contenido específicamente propiedad de Iker Romero Carames."
-      ]
-    },
-    "limitationOfLiability": {
-      "title": "Limitación de Responsabilidad",
-      "description": "El propietario no es responsable de los daños derivados de interferencias, omisiones, interrupciones, virus informáticos, averías o desconexiones debido a factores ajenos al control del propietario."
-    },
-    "lawAndJurisdiction": {
-      "title": "Ley Aplicable y Jurisdicción",
-      "description": "La ley española rige cualquier disputa o problema relacionado con este sitio web o las actividades en él. Ambas partes acuerdan la jurisdicción de los Tribunales de España para su resolución."
-    }
-  },
-  "privacyPolicy": {
-    "title": "Política de Privacidad",
-    "metaDescription": "Descubre cómo se recopilan, utilizan y protegen tus datos al interactuar con los servicios de diseño web de Iker Romero.",
-    "identification": {
-      "title": "Identificación del Responsable del Tratamiento",
-      "bulletPoints": {
-        "name": { "key": "Nombre" },
-        "address": { "key": "Dirección", "value": "España" }
-      }
-    },
-    "dataCollection": {
-      "title": "Recolección de Datos",
-      "description": "Al visitar mi sitio web, se recopilan datos para mejorar tu experiencia y ofrecerte un servicio personalizado. Estos incluyen:",
-      "list": [
-        "Correo electrónico y mensaje en el formulario de contacto.",
-        "Información técnica como la URL de origen y detalles del navegador, para mejorar la usabilidad del sitio y la eficacia de mis campañas publicitarias."
-      ]
-    },
-    "useOfData": {
-      "title": "Uso de Datos",
-      "description": "Los datos recopilados se utilizan exclusivamente para:",
-      "list": [
-        "Responder a consultas y procesar solicitudes de servicios.",
-        "Análisis interno para mejorar la experiencia del usuario en mi sitio web."
-      ]
-    },
-    "dataStorage": {
-      "title": "Almacenamiento de Datos",
-      "description": "Utilizo sistemas seguros como MongoDB para el almacenamiento de datos y Gmail junto con Nodemailer para las comunicaciones por correo electrónico. Estas herramientas son esenciales para operar mi sitio web y responder a tus solicitudes, sin compartir tus datos con terceros no relacionados."
-    },
-    "security": {
-      "title": "Seguridad",
-      "description": "La seguridad de tus datos es una prioridad. Implemento medidas de seguridad robustas para proteger la información recopilada y mantener su confidencialidad."
-    },
-    "userRights": {
-      "title": "Derechos del Usuario",
-      "description": {
-        "part1": "Conforme a la ley, tienes derecho a Acceder, Rectificar, Cancelar u Oponerte al uso de tus datos. Puedes ejercer estos derechos enviando una solicitud a ",
-        "part2": ", utilizando el mismo correo electrónico registrado en el sitio."
-      }
-    },
-    "durationOfDataRetention": {
-      "title": "Duración del Almacenamiento de Datos",
-      "description": "Los datos se retienen mientras sean necesarios para los fines indicados. Puedes solicitar su eliminación en cualquier momento, conforme a tus derechos ARCO."
-    },
-    "changesToThePrivacyPolicy": {
-      "title": "Cambios en la Política de Privacidad",
-      "description": "Esta política puede ser actualizada para reflejar cambios en las prácticas de privacidad. Las modificaciones se publicarán en el sitio para tu conocimiento."
-    }
   },
   "404NotFound": {
     "title": "404 - Página No Encontrada",

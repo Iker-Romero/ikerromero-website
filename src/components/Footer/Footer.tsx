@@ -1,37 +1,40 @@
+import GitHub from '@/components/Icons/GitHub'
+import LinkedIn from '@/components/Icons/LinkedIn'
 import Link from '@/components/Link/Link'
-import { getMessages } from 'i18n'
-import { getLocale, getTranslations } from 'next-intl/server'
+import { EMAIL, GITHUB_URL, LINKEDIN_URL } from 'consts'
+import { getTranslations } from 'next-intl/server'
 
-import LinksContainer from './components/LinksContainer/LinksContainer'
-import { aboutMeLinks, legalPaths } from './data'
+const profiles = [
+  { name: 'LinkedIn', href: LINKEDIN_URL, Icon: LinkedIn },
+  { name: 'GitHub', href: GITHUB_URL, Icon: GitHub }
+]
 
 const Footer = async () => {
   const t = await getTranslations('footer')
-  const locale = await getLocale()
-  const messages = await getMessages(locale)
-
-  const legalLinks = legalPaths.map(({ id, link }) => {
-    const { name } =
-      messages.footer.legal.links.find(dictLink => dictLink.id === id) ?? {}
-
-    return { name, link }
-  })
 
   return (
-    <footer className="bg-primary-dark py-8 px-4">
-      <div className="flex flex-col gap-8 max-w-225 mx-auto items-center w-fit">
-        <div className="inline-flex gap-8 w-fit justify-between items-center flex-wrap">
-          <div className="self-start">
-            <Link id="footerLogo" href="/" variant="logoSmall">
-              {'< Iker />'}
-            </Link>
-          </div>
-          <div className="inline-flex gap-8 justify-between flex-wrap">
-            <LinksContainer title={t('aboutMe.title')} links={aboutMeLinks} />
-            <LinksContainer title={t('legal.title')} links={legalLinks} />
-          </div>
+    <footer className="bg-primary-dark py-section">
+      <div className="max-w-225 mx-auto px-4 flex flex-col gap-6">
+        <div className="flex flex-col gap-2">
+          <h2>{t('title')}</h2>
+          <p>{t('text')}</p>
         </div>
-        <p className="text-sm text-text-dark text-center">{t('copyright')}</p>
+        <Link
+          href={`mailto:${EMAIL}`}
+          variant="action"
+          className="text-xl md:text-2xl"
+        >
+          {EMAIL}
+        </Link>
+        <div className="flex flex-wrap gap-x-8 gap-y-4">
+          {profiles.map(({ name, href, Icon }) => (
+            <Link key={name} {...{ href }} target="_blank" variant="action">
+              <Icon className="h-5" />
+              {name}
+            </Link>
+          ))}
+        </div>
+        <p className="text-sm text-text-dark">{t('copyright')}</p>
       </div>
     </footer>
   )

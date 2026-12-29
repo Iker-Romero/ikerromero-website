@@ -1,45 +1,35 @@
-import ContentEntry from '@/components/ContentEntry/ContentEntry'
 import { getMessages } from 'i18n'
-import { getLocale, getTranslations } from 'next-intl/server'
+import { getLocale } from 'next-intl/server'
 
-import { experience } from './data'
+const rowClass = 'grid md:grid-cols-[13rem_1fr] gap-x-8 gap-y-1'
 
 const Experience = async () => {
-  const t = await getTranslations('experience')
-
-  const locale = await getLocale()
-  const messages = await getMessages(locale)
+  const { experience } = await getMessages(await getLocale())
+  const { title, jobs, languages } = experience
 
   return (
-    <section id="experienceSection" className="flex flex-col gap-6">
-      <h2 id="experience" className="animate-hidden fadeInTop">
-        {t('title')}
-      </h2>
-      <div className="flex flex-col gap-12">
-        {experience.map(({ id, technologies, link, image }) => {
-          const job = messages.experience.jobs.find(job => job.id === id)
-
-          if (!job) {
-            console.error(`Job with id ${id} not found`)
-            return null
-          }
-
-          const { role, company, description, datesRange } = job
-
-          return (
-            <ContentEntry
-              key={id}
-              image={image}
-              variant="experience"
-              title={`${role} | ${company}`}
-              subtitle={datesRange}
-              description={description}
-              technologies={technologies}
-              link={link}
-            />
-          )
-        })}
-      </div>
+    <section className="flex flex-col gap-6">
+      <h2>{title}</h2>
+      <ol className="flex flex-col gap-6">
+        {jobs.map(({ dates, role, company, description }) => (
+          <li key={role} className={rowClass}>
+            <p className="text-text-medium">{dates}</p>
+            <div>
+              <h3 className="text-lg font-semibold text-text-light">
+                {role}
+                <span className="font-normal text-text-medium">
+                  , {company}
+                </span>
+              </h3>
+              <p>{description}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+      <p className={rowClass}>
+        <span className="text-text-medium">{languages.label}</span>
+        <span>{languages.value}</span>
+      </p>
     </section>
   )
 }
