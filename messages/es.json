@@ -26,44 +26,6 @@
     "email": "Escríbeme",
     "cv": "CV"
   },
-  "contact": {
-    "CTA": "Comencemos",
-    "title": "Hablemos de tu proyecto",
-    "metaTitle": "Contacto | Iker Romero",
-    "description": "Rellena el formulario o envíame un mensaje a ",
-    "metaDescription": "Demos vida a tu proyecto. Ponte en contacto para discutir tus necesidades de diseño y desarrollo web. Completa el formulario o envíame un mensaje directamente.",
-    "placeholders": {
-      "email": "Correo electrónico",
-      "message": "Cuéntame sobre tu proyecto"
-    },
-    "privacyPolicy": {
-      "label": "Acepto la",
-      "anchor": "política de privacidad"
-    },
-    "errors": {
-      "emailRequired": "Escribe tu correo electrónico",
-      "emailInvalid": "El correo electrónico no es válido",
-      "messageRequired": "Escribe un mensaje",
-      "messageTooShort": "El mensaje debe tener al menos 10 caracteres",
-      "messageTooLong": "El mensaje no puede pasar de 5000 caracteres",
-      "privacyPolicyRequired": "Acepta la política de privacidad para continuar"
-    },
-    "submit": "Enviar",
-    "toast": {
-      "pending": "Enviando...",
-      "success": {
-        "title": "Mensaje enviado",
-        "description": "¡Gracias por tu interés! Me pondré en contacto contigo pronto para ver cómo podemos trabajar juntos."
-      },
-      "error": {
-        "title": "Error",
-        "description": {
-          "part1": "Hubo un problema al enviar tu mensaje. Por favor, envíame un correo a",
-          "part2": "o intenta nuevamente más tarde."
-        }
-      }
-    }
-  },
   "experience": {
     "title": "Experiencia",
     "jobs": [
@@ -194,56 +156,6 @@
     "title": "Contacto",
     "text": "La mejor forma de contactar conmigo es por correo.",
     "copyright": "© 2023-presente Iker Romero. Todos los derechos reservados."
-  },
-  "privacyPolicy": {
-    "title": "Política de Privacidad",
-    "metaDescription": "Descubre cómo se recopilan, utilizan y protegen tus datos al interactuar con los servicios de diseño web de Iker Romero.",
-    "identification": {
-      "title": "Identificación del Responsable del Tratamiento",
-      "bulletPoints": {
-        "name": { "key": "Nombre" },
-        "address": { "key": "Dirección", "value": "España" }
-      }
-    },
-    "dataCollection": {
-      "title": "Recolección de Datos",
-      "description": "Al visitar mi sitio web, se recopilan datos para mejorar tu experiencia y ofrecerte un servicio personalizado. Estos incluyen:",
-      "list": [
-        "Correo electrónico y mensaje en el formulario de contacto.",
-        "Información técnica como la URL de origen y detalles del navegador, para mejorar la usabilidad del sitio y la eficacia de mis campañas publicitarias."
-      ]
-    },
-    "useOfData": {
-      "title": "Uso de Datos",
-      "description": "Los datos recopilados se utilizan exclusivamente para:",
-      "list": [
-        "Responder a consultas y procesar solicitudes de servicios.",
-        "Análisis interno para mejorar la experiencia del usuario en mi sitio web."
-      ]
-    },
-    "dataStorage": {
-      "title": "Almacenamiento de Datos",
-      "description": "Utilizo sistemas seguros como MongoDB para el almacenamiento de datos y Gmail junto con Nodemailer para las comunicaciones por correo electrónico. Estas herramientas son esenciales para operar mi sitio web y responder a tus solicitudes, sin compartir tus datos con terceros no relacionados."
-    },
-    "security": {
-      "title": "Seguridad",
-      "description": "La seguridad de tus datos es una prioridad. Implemento medidas de seguridad robustas para proteger la información recopilada y mantener su confidencialidad."
-    },
-    "userRights": {
-      "title": "Derechos del Usuario",
-      "description": {
-        "part1": "Conforme a la ley, tienes derecho a Acceder, Rectificar, Cancelar u Oponerte al uso de tus datos. Puedes ejercer estos derechos enviando una solicitud a ",
-        "part2": ", utilizando el mismo correo electrónico registrado en el sitio."
-      }
-    },
-    "durationOfDataRetention": {
-      "title": "Duración del Almacenamiento de Datos",
-      "description": "Los datos se retienen mientras sean necesarios para los fines indicados. Puedes solicitar su eliminación en cualquier momento, conforme a tus derechos ARCO."
-    },
-    "changesToThePrivacyPolicy": {
-      "title": "Cambios en la Política de Privacidad",
-      "description": "Esta política puede ser actualizada para reflejar cambios en las prácticas de privacidad. Las modificaciones se publicarán en el sitio para tu conocimiento."
-    }
   },
   "404NotFound": {
     "title": "404 - Página No Encontrada",

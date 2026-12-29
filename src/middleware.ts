@@ -12,7 +12,7 @@ export default createMiddleware({
 })
 
 export const config = {
-  // Every page, so that an address without a language gets the visitor's. Not the
-  // API, Next.js's own files or anything with an extension.
-  matcher: ['/((?!api|_next|_vercel|.*\\..*).*)']
+  // Every page, so that an address without a language gets the visitor's. Not
+  // Next.js's own files or anything with an extension.
+  matcher: ['/((?!_next|_vercel|.*\\..*).*)']
 }

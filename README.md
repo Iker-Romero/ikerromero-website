@@ -9,8 +9,6 @@ Personal portfolio website.
 - [Next.js](https://nextjs.org/) (App Router)
 - [next-intl](https://next-intl-docs.vercel.app/) (i18n: English/Spanish)
 - [PostHog](https://posthog.com/) (analytics via Cloudflare Worker proxy)
-- [MongoDB](https://www.mongodb.com/) + [Mongoose](https://mongoosejs.com/)
-- [Nodemailer](https://nodemailer.com/) (contact form)
 - Deployed on [Vercel](https://vercel.com/)
 
 ## Setup
@@ -34,8 +32,6 @@ Key variables:
 
 - `NEXT_PUBLIC_POSTHOG_KEY` / `NEXT_PUBLIC_POSTHOG_HOST` — Analytics
 - `NEXT_PUBLIC_ENABLE_POSTHOG` — Set `false` locally, `true` in production
-- `MONGODB_URI` — Database connection
-- `NODEMAILER_EMAIL` / `NODEMAILER_PASSWORD` — Contact form
 
 ## Documentation
 
