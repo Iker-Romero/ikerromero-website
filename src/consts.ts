@@ -23,14 +23,9 @@ export const CV_PATHS: Record<string, string> = {
 
 // Metadata
 
-export const PRODUCTION_HOSTNAME = 'ikerromero.com'
 export const BASE_URL =
-  process.env.NEXT_PUBLIC_BASE_URL || `https://www.${PRODUCTION_HOSTNAME}`
+  process.env.NEXT_PUBLIC_BASE_URL || 'https://www.ikerromero.com'
 
 // Colors (hex values for non-CSS contexts: meta tags)
 
 export const HEX_PRIMARY_MEDIUM = '#0e2a3a'
-
-// Analytics
-
-export const GTM_ID = 'GTM-5HPFGSZR'

@@ -18,17 +18,12 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@formatjs/intl-localematcher": "^0.4.2",
-    "@next/third-parties": "^14.0.1",
     "@tailwindcss/postcss": "^4.1.18",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "dayjs": "^1.11.9",
     "lucide-react": "^0.563.0",
-    "negotiator": "^0.6.3",
     "next": "^14.1.0",
     "next-intl": "latest",
-    "posthog-js": "^1.336.4",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "sharp": "^0.34.5",
@@ -39,7 +34,6 @@
   "devDependencies": {
     "@tailwindcss/node": "^4.1.18",
     "@trivago/prettier-plugin-sort-imports": "^4.2.0",
-    "@types/negotiator": "^0.6.1",
     "@types/node": "20.4.8",
     "@types/react": "^18.2.45",
     "@types/react-dom": "^18.2.17",
