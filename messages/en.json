@@ -72,6 +72,12 @@
         "badge": "118 workouts logged",
         "description": "The gym tracker I train with, since October 2025. It works offline. Coding agents wrote the code: I decide what to build, question their plan and ask for tests. There are more than 500.",
         "linkText": "Open the demo"
+      },
+      "beatnash": {
+        "name": "Beat Nash",
+        "badge": "895,000 practice games",
+        "description": "An AI that taught itself Catan in one night, on my laptop. You can play against it in your browser. I worked out the plan with coding agents, and changed course when it didn’t work. They wrote the code.",
+        "linkText": "Play against it"
       }
     }
   },
@@ -145,9 +151,9 @@
         ]
       },
       {
-        "title": "Other projects",
+        "title": "Another project",
         "paragraphs": [
-          "A poker solver in Rust, with more than 1,100 tests, and a Catan AI that teaches itself to play. I decided what to build, and agents wrote the code."
+          "A poker solver in Rust, with more than 1,100 tests. I worked out the plan with coding agents, and they wrote the code."
         ]
       }
     ]
