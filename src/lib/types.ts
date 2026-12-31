@@ -15,4 +15,6 @@ export type TechnologiesType = (
   | 'Stripe'
   | 'SQLite'
   | 'Expo'
+  | 'Rust'
+  | 'PyTorch'
 )[]

@@ -2,10 +2,10 @@ import { TechnologiesType } from '@/lib/types'
 
 import { Locale } from '../../../globals'
 
-export type ProjectId = 'habitsflow' | 'liftlog'
+export type ProjectId = 'habitsflow' | 'liftlog' | 'beatnash'
 
 type ProjectType = {
-  /** One picture for each language, because it has text in it */
+  /** One for each language, for the pictures that have text in them */
   image: Record<Locale, string>
   technologies: TechnologiesType
   link: string
@@ -34,5 +34,13 @@ export const projects: Record<ProjectId, ProjectType> = {
     },
     link: 'https://demo.lift-log-66w.pages.dev',
     technologies: ['TypeScript', 'React', 'Tailwind CSS', 'SQLite']
+  },
+  beatnash: {
+    image: {
+      en: '/images/projects/beat-nash.webp',
+      es: '/images/projects/beat-nash.webp'
+    },
+    link: 'https://beatnash.ikerromero.com',
+    technologies: ['TypeScript', 'React', 'Rust', 'PyTorch']
   }
 }

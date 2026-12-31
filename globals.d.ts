@@ -1,3 +1,5 @@
+import type { ProjectId } from '@/components/Projects/data'
+
 import { locales } from './consts'
 
 // Internaitionalization
@@ -40,7 +42,7 @@ type Project = {
 }
 
 type Projects = {
-  items: { [key in 'habitsflow' | 'liftlog']: Project }
+  items: Record<ProjectId, Project>
 }
 
 // Story and agents (sections with a title on the left and text on the right)
