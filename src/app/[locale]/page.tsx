@@ -20,6 +20,7 @@ const Home = ({ params: { locale } }: Props) => {
       <Story />
       <Agents />
       <Project id="liftlog" variant="feature" />
+      <Project id="beatnash" variant="feature" />
       <Experience />
     </div>
   )

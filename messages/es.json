@@ -72,6 +72,12 @@
         "badge": "118 entrenos registrados",
         "description": "La app de gimnasio con la que entreno desde octubre de 2025. Funciona sin conexión. El código lo escribieron agentes de IA: yo decido qué hacer, cuestiono su plan y pido tests. Ya hay más de 500.",
         "linkText": "Abrir la demo"
+      },
+      "beatnash": {
+        "name": "Beat Nash",
+        "badge": "895.000 partidas de práctica",
+        "description": "Una IA que aprendió sola a jugar al Catan en una noche, en mi portátil. Puedes jugar contra ella en el navegador. Pensé el plan con agentes de IA y cambié de rumbo cuando no funcionaba. El código lo escribieron ellos.",
+        "linkText": "Jugar contra ella"
       }
     }
   },
@@ -145,9 +151,9 @@
         ]
       },
       {
-        "title": "Otros proyectos",
+        "title": "Otro proyecto",
         "paragraphs": [
-          "Un solver de póker en Rust, con más de 1.100 tests, y una IA de Catan que aprende a jugar sola. Yo decidí qué hacer y los agentes escribieron el código."
+          "Un solver de póker en Rust, con más de 1.100 tests. Pensé el plan con agentes de IA, y ellos escribieron el código."
         ]
       }
     ]
