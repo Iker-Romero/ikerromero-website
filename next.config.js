@@ -1,6 +1,6 @@
 import intlPlugin from 'next-intl/plugin'
 
-const withNextIntl = intlPlugin()
+const withNextIntl = intlPlugin('./src/i18n.ts')
 
 export default withNextIntl({
   reactStrictMode: false,

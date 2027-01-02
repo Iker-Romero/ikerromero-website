@@ -3,16 +3,17 @@ import Experience from '@/components/Experience/Experience'
 import Hero from '@/components/Hero/Hero'
 import Project from '@/components/Project/Project'
 import Story from '@/components/Story/Story'
-import { unstable_setRequestLocale } from 'next-intl/server'
+import { setRequestLocale } from 'next-intl/server'
 
 import { Locale } from '../../../globals'
 
 type Props = {
-  params: { locale: Locale }
+  params: Promise<{ locale: Locale }>
 }
 
-const Home = ({ params: { locale } }: Props) => {
-  unstable_setRequestLocale(locale)
+const Home = async ({ params }: Props) => {
+  const { locale } = await params
+  setRequestLocale(locale)
 
   return (
     <div className="flex flex-col gap-page">
