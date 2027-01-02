@@ -2,7 +2,8 @@ import Footer from '@/components/Footer/Footer'
 import Navbar from '@/components/Navbar/Navbar'
 import { cn } from '@/lib/utils'
 import { BASE_URL, FULL_NAME, HEX_PRIMARY_MEDIUM, locales } from 'consts'
-import { getTranslations, unstable_setRequestLocale } from 'next-intl/server'
+import { NextIntlClientProvider } from 'next-intl'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { Exo_2 } from 'next/font/google'
 import { ReactNode } from 'react'
 import { getAlternates } from 'utils/metadata'
@@ -14,15 +15,16 @@ const exo = Exo_2({ subsets: ['latin'] })
 
 type Props = {
   children: ReactNode
-  params: { locale: Locale }
+  params: Promise<{ locale: Locale }>
 }
 
 export async function generateStaticParams() {
   return locales.map(locale => ({ locale }))
 }
 
-export const generateMetadata = async ({ params: { locale } }: Props) => {
-  unstable_setRequestLocale(locale)
+export const generateMetadata = async ({ params }: Props) => {
+  const { locale } = await params
+  setRequestLocale(locale)
 
   const t = await getTranslations({ locale, namespace: 'home' })
 
@@ -51,11 +53,9 @@ export const generateMetadata = async ({ params: { locale } }: Props) => {
   }
 }
 
-export default async function RootLayout({
-  children,
-  params: { locale }
-}: Props) {
-  unstable_setRequestLocale(locale)
+export default async function RootLayout({ children, params }: Props) {
+  const { locale } = await params
+  setRequestLocale(locale)
 
   return (
     <html lang={locale}>
@@ -69,13 +69,16 @@ export default async function RootLayout({
           'flex flex-col min-h-screen bg-primary-medium leading-normal antialiased text-text-light'
         )}
       >
-        <header>
-          <Navbar />
-        </header>
-        <main className="grow shrink-0 max-w-225 w-full px-4 pt-intro pb-page self-center">
-          {children}
-        </main>
-        <Footer />
+        {/* For the links, which need the language. No text goes to the browser. */}
+        <NextIntlClientProvider messages={null}>
+          <header>
+            <Navbar />
+          </header>
+          <main className="grow shrink-0 max-w-225 w-full px-4 pt-intro pb-page self-center">
+            {children}
+          </main>
+          <Footer />
+        </NextIntlClientProvider>
       </body>
     </html>
   )

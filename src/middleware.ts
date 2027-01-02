@@ -8,7 +8,10 @@ export default createMiddleware({
   localePrefix,
   // Each page declares its own alternates (see getAlternates). The ones that the
   // middleware adds as a header sent x-default to an address without a language.
-  alternateLinks: false
+  alternateLinks: false,
+  // The chosen language is remembered for a year. By default, only until the
+  // browser closes.
+  localeCookie: { maxAge: 60 * 60 * 24 * 365 }
 })
 
 export const config = {
